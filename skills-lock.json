@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "premium-ui-design": {
+      "commit": "56963dea5876e56f463aa0b05bdcf9ce5b55eb71",
+      "computedHash": "8f107ca41dbfa0618e07570423e07eb9bc2bdebc74d43bfc13cad2b234d5ec51",
+      "skillPath": "skills/premium-ui-design/SKILL.md",
+      "source": "zengyincen/marketing-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
